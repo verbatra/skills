@@ -59,7 +59,7 @@ A run that completed can still carry notices, each in
 `BUDGET_TOKENS_EXCEEDED`,
 `CACHE_VERSION_UNRECOGNIZED`, `PROVENANCE_VERSION_UNRECOGNIZED`,
 `PROVENANCE_FILE_TOO_LARGE`, `LIMITS_FILE_IGNORED` (the limits file could not be used: fix permissions or the filesystem error if it is unreadable, otherwise copy the existing file before restoring, replacing or deleting it), `LOCALE_STATE_CARRIED_OVER`,
-`LOCALE_STATE_CARRY_OVER_SKIPPED`, `LOCK_ENTRIES_DROPPED` (a run replaced lock entries for keys that appear in neither the source file nor the locale's file, so their lock entries and provenance are gone: if another config shares the directory, give each config its own project root with the --cwd flag, otherwise nothing is needed), and the locale support warnings
+`LOCALE_STATE_CARRY_OVER_SKIPPED`, `LOCK_ENTRIES_DROPPED` (a run replaced lock entries for keys that appear in neither the source file nor the locale's file, so their lock entries and provenance are gone: if another config shares the directory, give each config its own project root with `--cwd`, otherwise nothing is needed), and the locale support warnings
 `LOCALE_UNVERIFIED_BY_PROVIDER`, `LOCALE_NOT_WELL_TESTED`,
 `GLOSSARY_UNSUPPORTED_BY_PROVIDER` and `FORMALITY_UNSUPPORTED_BY_PROVIDER`,
 `SOURCE_FOREIGN_PLACEHOLDERS` (source values to translate hold a placeholder-shaped
