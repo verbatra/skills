@@ -353,7 +353,7 @@ function skillNoticeCodes() {
     "plus the codes a provider raises",
     "notice code list",
   );
-  return allBackticked(sentence);
+  return allBackticked(sentence).filter((token) => /^[A-Z][A-Z0-9_]+$/.test(token));
 }
 
 function mcpToolNameByIdentifier() {
